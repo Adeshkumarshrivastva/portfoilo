@@ -28,10 +28,10 @@ export const orbit = [
 export const marquee = ['React.js', 'Next.js', 'Node.js', 'Express.js', 'Hono.js', 'ASP.NET', 'MongoDB', 'MySQL', 'PostgreSQL', 'Tailwind CSS', 'Bootstrap', 'Redux Toolkit', 'React Native', 'TypeScript', 'Payload CMS', 'WebSockets', 'JWT', 'Docker']
 
 export const whyHire = [
-  { icon: '🛡️', title: 'Security-first APIs', text: 'JWT auth, role-based access control, audit logging and strict validation — built for banking-grade compliance.' },
-  { icon: '⚡', title: 'Performance-minded', text: 'Optimised SQL & MongoDB queries, lazy loading and code splitting for large datasets and fast UIs.' },
-  { icon: '📱', title: 'Web + Android + iOS', text: 'Schema design to REST APIs to web dashboards to Android & iOS apps — I can take a feature from idea to production.' },
-  { icon: '🤝', title: 'Business-aware', text: 'I work directly with stakeholders and turn requirements into reliable, timely releases.' },
+  { title: 'Security-first APIs', text: 'JWT auth, role-based access control, audit logging and strict validation — built for banking-grade compliance.' },
+  { title: 'Performance-minded', text: 'Optimised SQL & MongoDB queries, lazy loading and code splitting for large datasets and fast UIs.' },
+  { title: 'Web + Android + iOS', text: 'Schema design to REST APIs to web dashboards to Android & iOS apps — I can take a feature from idea to production.' },
+  { title: 'Business-aware', text: 'I work directly with stakeholders and turn requirements into reliable, timely releases.' },
 ]
 
 export const experience = [
@@ -212,11 +212,3 @@ export const education = {
   period: '2020 – 2024',
   place: 'Jaipur, Rajasthan',
 }
-
-export const attributes = [
-  { label: 'Frontend (React / Next.js)', value: 92, color: 'var(--cyan)' },
-  { label: 'Backend (Node / Express)', value: 90, color: 'var(--lime)' },
-  { label: 'Security & RBAC', value: 88, color: 'var(--pink)' },
-  { label: 'Databases (SQL + NoSQL)', value: 85, color: 'var(--gold)' },
-  { label: 'Mobile (React Native)', value: 76, color: 'var(--violet)' },
-]
