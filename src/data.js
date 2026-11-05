@@ -212,3 +212,11 @@ export const education = {
   period: '2020 – 2024',
   place: 'Jaipur, Rajasthan',
 }
+
+export const attributes = [
+  { label: 'Frontend (React / Next.js)', value: 92, color: 'var(--cyan)' },
+  { label: 'Backend (Node / Express)', value: 90, color: 'var(--lime)' },
+  { label: 'Security & RBAC', value: 88, color: 'var(--pink)' },
+  { label: 'Databases (SQL + NoSQL)', value: 85, color: 'var(--gold)' },
+  { label: 'Mobile (React Native)', value: 76, color: 'var(--violet)' },
+]
