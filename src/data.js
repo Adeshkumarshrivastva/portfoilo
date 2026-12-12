@@ -15,16 +15,6 @@ export const stats = [
   { to: 4, suffix: '', label: 'Industries served' },
 ]
 
-export const orbit = [
-  { label: 'React', color: '#61dafb' },
-  { label: 'React Native', color: '#c084fc' },
-  { label: 'Node.js', color: '#68d391' },
-  { label: 'Next.js', color: '#ffffff' },
-  { label: 'MongoDB', color: '#34d399' },
-  { label: 'MySQL', color: '#60a5fa' },
-  { label: 'TypeScript', color: '#3b82f6' },
-]
-
 export const marquee = ['React.js', 'Next.js', 'Node.js', 'Express.js', 'Hono.js', 'ASP.NET', 'MongoDB', 'MySQL', 'PostgreSQL', 'Tailwind CSS', 'Bootstrap', 'Redux Toolkit', 'React Native', 'TypeScript', 'Payload CMS', 'WebSockets', 'JWT', 'Docker']
 
 export const whyHire = [
@@ -43,6 +33,8 @@ export const experience = [
     points: [
       'Developing enterprise applications for the PMC Portal and PMC mobile app, focusing on scalable backend services and responsive frontends with React.js, Next.js and Node.js.',
       'Working with Payload CMS and React Native across web and mobile.',
+      'Building mental health products, and using the HRMS for attendance, leave and salary workflows.',
+      'Created AI products — Mitra AI, Minds AI and the Dr. Positive chatbot — and a game.',
       'Architecting secure RESTful APIs with Express.js, including role-based access control and data validation.',
       'Designing hybrid database solutions (MySQL and MongoDB) for high-volume reporting and real-time data sync.',
     ],
@@ -80,13 +72,13 @@ export const projects = [
     subtitle: 'Positive Mind Care — web platform',
     category: 'Positive Mind Care',
     description:
-      'Enterprise web portal for Positive Mind Care with scalable backend services, role-based access and a responsive Next.js frontend.',
+      'Enterprise web portal for Positive Mind Care, a mental health platform, with scalable backend services, role-based access and a responsive Next.js frontend.',
     highlights: ['Next.js + React frontend', 'Secure Express REST APIs with RBAC', 'MySQL + MongoDB hybrid reporting'],
     tags: ['Next.js', 'React.js', 'Node.js', 'Express.js', 'MySQL', 'MongoDB', 'Payload CMS'],
     accent: ['#8f80ff', '#2ee6e0'],
   },
   {
-    title: 'PMC Ambassador',
+    title: 'PMC Ambassador Portal',
     art: 'people',
     subtitle: 'Positive Mind Care — ambassador program',
     category: 'Positive Mind Care',
@@ -97,9 +89,9 @@ export const projects = [
     accent: ['#ff6fb7', '#ffb84d'],
   },
   {
-    title: 'PMC Global Academy',
+    title: 'PMC LMS Academy',
     art: 'cards',
-    subtitle: 'Positive Mind Care — learning platform',
+    subtitle: 'Positive Mind Care — learning management system',
     category: 'Positive Mind Care',
     description:
       'Learning and academy platform under Positive Mind Care, with content managed through Payload CMS and a fast, responsive Next.js frontend.',
@@ -134,6 +126,7 @@ export const projects = [
     art: 'dash',
     subtitle: 'ITC — Field Team Management System',
     category: 'Enterprise',
+    also: ['E-commerce'],
     description:
       'Enterprise platform for field operations: role-based auth, real-time attendance, beat planning and competition tracking, with offline data sync for field agents.',
     highlights: ['JWT + RBAC backend', 'Redux-driven dashboards', 'File uploads & offline sync'],
@@ -161,6 +154,17 @@ export const projects = [
     highlights: ['Rule-based validation', 'Indexed high-volume SQL', 'Excel/CSV export & dashboards'],
     tags: ['React.js', 'Redux', 'Node.js', 'Express.js', 'SQL'],
     accent: ['#f59e0b', '#ef4444'],
+  },
+  {
+    title: 'Bank of Baroda HRMS App',
+    art: 'phone',
+    subtitle: 'Bank of Baroda — HR management app',
+    category: 'Banking',
+    also: ['Mobile'],
+    description: 'HRMS app built for Bank of Baroda, covering attendance, leave and the employee structure.',
+    highlights: ['Attendance module', 'Leave module', 'Employee structure module'],
+    tags: ['HRMS', 'Attendance', 'Leave', 'Mobile App'],
+    accent: ['#fb923c', '#ffd23f'],
   },
   {
     title: 'HRMS Portal',
@@ -198,12 +202,12 @@ export const projects = [
 ]
 
 export const skillGroups = [
-  { name: 'Frontend', items: ['HTML5', 'CSS3', 'React.js', 'Next.js', 'Redux Toolkit', 'React Native', 'Tailwind CSS', 'Bootstrap', 'Material UI', 'Mantine UI'] },
-  { name: 'Backend', items: ['Node.js', 'Express.js', 'Hono.js', 'ASP.NET', 'PHP', 'REST API Design', 'JWT Auth', 'WebSockets'] },
-  { name: 'Databases', items: ['MongoDB (Mongoose)', 'MySQL', 'PostgreSQL', 'Query Optimisation'] },
-  { name: 'Languages', items: ['JavaScript (ES6+)', 'TypeScript', 'Python', 'Java', 'C++', 'SQL'] },
-  { name: 'Tools', items: ['Git', 'VS Code', 'Postman', 'Android Studio', 'Docker (basic)'] },
-  { name: 'Ways of working', items: ['Problem Solving', 'Cross-functional Collaboration', 'Agile', 'Technical Documentation'] },
+  { name: 'Frontend', color: '#00f0ff', items: ['HTML5', 'CSS3', 'React.js', 'Next.js', 'Redux Toolkit', 'React Native', 'Tailwind CSS', 'Bootstrap', 'Material UI', 'Mantine UI'] },
+  { name: 'Backend', color: '#b6ff3c', items: ['Node.js', 'Express.js', 'Hono.js', 'ASP.NET', 'PHP', 'REST API Design', 'JWT Auth', 'WebSockets'] },
+  { name: 'Databases', color: '#ffd23f', items: ['MongoDB (Mongoose)', 'MySQL', 'PostgreSQL', 'Query Optimisation'] },
+  { name: 'Languages', color: '#ff7ae6', items: ['JavaScript (ES6+)', 'TypeScript', 'Python', 'Java', 'C++', 'SQL'] },
+  { name: 'Tools', color: '#a98bff', items: ['Git', 'VS Code', 'Postman', 'Android Studio', 'Docker (basic)'] },
+  { name: 'Ways of working', color: '#ff9a5c', items: ['Problem Solving', 'Cross-functional Collaboration', 'Agile', 'Technical Documentation'] },
 ]
 
 export const education = {
@@ -212,3 +216,10 @@ export const education = {
   period: '2020 – 2024',
   place: 'Jaipur, Rajasthan',
 }
+
+export const aiProjects = [
+  { title: 'Mitra AI', art: 'chat', kind: 'AI', description: 'An AI product I built.', accent: ['#2ee6e0', '#8f80ff'] },
+  { title: 'Minds AI', art: 'chat', kind: 'AI', description: 'An AI product I built.', accent: ['#c084fc', '#ff6fb7'] },
+  { title: 'Dr. Positive', art: 'chat', kind: 'AI CHATBOT', description: 'An AI chatbot I built.', accent: ['#a3e635', '#2ee6e0'] },
+  { title: 'My Game', art: 'game', kind: 'GAME', description: 'A game I built.', accent: ['#ffb84d', '#ff6fb7'] },
+]
